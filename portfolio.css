@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+.heading {
+    padding: 30px;
+}
+#name {
+    background-color: rgb(21, 215, 218);
+    padding: 10px;
+    font-family: 'Gill Sans', Calibri, sans-serif;
+}
+#job {
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.img1 {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 4px solid rgb(28, 194, 175);
+}
+.left-section {
+    padding-right: 40px;
+    border-right: 2px solid #ccc;
+}
+.right-section {
+    padding-left: 40px;
+    max-width: 700px;
+    line-height: 1.6;
+}
+.p1{
+    background-color: rgb(28,194,175);
+    height: 300px;
+    width: 280px;
+    border-radius: 18px;
+    padding: 8px;
+    border-color: black;
+    border-style: solid;
+}
+.skills{
+    background-color: rgb(28,194,175);
+    height: 265px;
+    width: 280px;
+    border-radius: 18px;
+    padding: 25px;
+    border-color: black;
+    border-style: solid;
+}
+.content{
+    display: flex;
+    gap: 20px;
+}
+.projects{
+    background-color: rgb(28,194,175);
+    height: 238px;
+    width: 955px;
+    border-radius: 18px;
+    padding: 25px;
+    border-color: black;
+    border-style: solid;
+}
+.p3{
+    background-color: rgb(28,194,175);
+    height: 265px;
+    width: 280px;
+    border-radius: 18px;
+    padding: 25px;
+    border-color: black;
+    border-style: solid;
+}
+.od{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.res{
+    height:600px;
+    width:600px;
+    background-color: rgb(28,194,175);
+    border-radius: 18px;
+    padding: 25px;
+    border-color: black;
+    border-style: solid;
+}
+.contact{
+    height:280px;
+    width:600px;
+    background-color: rgb(28,194,175);
+    border-radius: 18px;
+    padding: 25px;
+    border-color: black;
+    border-style: solid;
+    font-size: large;
+}
